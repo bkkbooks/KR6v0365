@@ -1,0 +1,98 @@
+canonical_identifier: bkk:krp/KR6v0365/B/v1
+canonical_location: https://kanripo.org/bkk/KR6v0365/B/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菩提道次第直講
+  identifiers:
+    krp: KR6v0365
+    cbeta: B10n0066
+    cbeta_old_id: B10n0066
+    authorityid: CA0006150
+    json_key: B0066
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0066.xml
+    old_id: B10n0066
+  edition:
+    short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0365_000-B.yaml, hash: 'sha256:8a785030732e1a2d0db25c926ef2884b2d3cc0f998af4d3adfdcdaec6341f8ee'}
+  - {seq: 1, filename: KR6v0365_001-B.yaml, hash: 'sha256:58a211b9a39f920e6137e8da11e1ffbee7b0ddcbeb1bed95e69dbf6a50fbcf0b'}
+  - {seq: 2, filename: KR6v0365_002-B.yaml, hash: 'sha256:de56d5566904047f5096cd24fdda6b7e75638bf61eabc10bf1d2360b3fef9e21'}
+  - {seq: 3, filename: KR6v0365_003-B.yaml, hash: 'sha256:59957dfc3f23db3a8530dd1e9227c0096897b8a2dde396a97b9ccca8fd6e4dfc'}
+  - {seq: 4, filename: KR6v0365_004-B.yaml, hash: 'sha256:3de9141423e4dab780f16725d9c2bdbdf314f247036a23821e0644778d1adaa9'}
+  - {seq: 5, filename: KR6v0365_005-B.yaml, hash: 'sha256:d81bcc63148a94ffb0fc88f44fb0a486572923756017c9c00a5a4758c3ffcfa9'}
+  - {seq: 6, filename: KR6v0365_006-B.yaml, hash: 'sha256:9b067203d29176329c28bcf43581b581f3d32d7a4cb04d605ffee7e46ab3ad90'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0365_000-B.markers.yaml, hash: 'sha256:8cb7887c882e7fa61055fa9d96e4a319edad83ae04b50c864456211daed34cac'}
+  - {seq: 1, role: markers, filename: assets/KR6v0365_001-B.markers.yaml, hash: 'sha256:283a25e3993cc6131782fe38ad5c989039437847c1ddcdd33809184b27e2a435'}
+  - {seq: 2, role: markers, filename: assets/KR6v0365_002-B.markers.yaml, hash: 'sha256:94d426f95235adec92310c3619cfaf09cbd0f6b40850e5f3829bb0234b998e7f'}
+  - {seq: 3, role: markers, filename: assets/KR6v0365_003-B.markers.yaml, hash: 'sha256:ee3eb3e17c16a3a5dd24d6ff17b040f68288e4411a1037c8dee58d03e39238ae'}
+  - {seq: 4, role: markers, filename: assets/KR6v0365_004-B.markers.yaml, hash: 'sha256:0fc155556a7fa0d8c64905108613e60c63b0e4ede0aab86a3993cdd2f8710252'}
+  - {seq: 5, role: markers, filename: assets/KR6v0365_005-B.markers.yaml, hash: 'sha256:c82a2e3c382babe9d3d927db37f8974147b521e06d91d3ec5044999a12ac0952'}
+  - {seq: 6, role: markers, filename: assets/KR6v0365_006-B.markers.yaml, hash: 'sha256:1f9971b44d920d2ad153d934aa2e8f96cd01a34f996b37aa39208569ecd7d185'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0365_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 5069
+  label: 菩提道次第直講卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0365_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 7521
+  label: 菩提道次第直講卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0365_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 5171
+  label: 菩提道次第直講卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0365_B_004-juan-start
+    span:
+    - body
+    - 0
+    - 6932
+  label: 菩提道次第直講卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0365_B_005-juan-start
+    span:
+    - body
+    - 0
+    - 6673
+  label: 菩提道次第直講卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0365_B_006-juan-start
+    span:
+    - body
+    - 0
+    - 7833
+  label: 菩提道次第直講卷第六
+  type: juan
+  level: 1
+hash: sha256:72c9bab2948c8c099e14dd6b59bee07bd6f323af9ce47b5ed7342182d565ffd9
