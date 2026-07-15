@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0365/v1
 canonical_location: https://kanripo.org/bkk/KR6v0365/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 菩提道次第直講
   source:
@@ -19,20 +19,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0365_000.yaml, hash: 'sha256:8a785030732e1a2d0db25c926ef2884b2d3cc0f998af4d3adfdcdaec6341f8ee'}
-  - {seq: 1, filename: KR6v0365_001.yaml, hash: 'sha256:58a211b9a39f920e6137e8da11e1ffbee7b0ddcbeb1bed95e69dbf6a50fbcf0b'}
-  - {seq: 2, filename: KR6v0365_002.yaml, hash: 'sha256:de56d5566904047f5096cd24fdda6b7e75638bf61eabc10bf1d2360b3fef9e21'}
-  - {seq: 3, filename: KR6v0365_003.yaml, hash: 'sha256:59957dfc3f23db3a8530dd1e9227c0096897b8a2dde396a97b9ccca8fd6e4dfc'}
-  - {seq: 4, filename: KR6v0365_004.yaml, hash: 'sha256:3de9141423e4dab780f16725d9c2bdbdf314f247036a23821e0644778d1adaa9'}
-  - {seq: 5, filename: KR6v0365_005.yaml, hash: 'sha256:d81bcc63148a94ffb0fc88f44fb0a486572923756017c9c00a5a4758c3ffcfa9'}
-  - {seq: 6, filename: KR6v0365_006.yaml, hash: 'sha256:9b067203d29176329c28bcf43581b581f3d32d7a4cb04d605ffee7e46ab3ad90'}
+  - {seq: 1, filename: KR6v0365_001.yaml, hash: 'sha256:aa1eddfdcd1a47d78be7c6f54980fb2cb18e787584d7760874cacc2d9e155d51'}
+  - {seq: 2, filename: KR6v0365_002.yaml, hash: 'sha256:e020bae0e6cfa46ff0fff36ab2242b81726bf341ca1c9ba2146f2440163ea96c'}
+  - {seq: 3, filename: KR6v0365_003.yaml, hash: 'sha256:16d97e63a043c6cafe14610a3f9b4f49fcd5b5c99d45c2e7778da07ef91f724a'}
+  - {seq: 4, filename: KR6v0365_004.yaml, hash: 'sha256:84f8b663dbe89a0583c3e561cc118d164e63fa69c1fa65927fa499de5be739ba'}
+  - {seq: 5, filename: KR6v0365_005.yaml, hash: 'sha256:a15a95aa1022a3452d8f0c5e5d5ff31ece53d73c5c96c2fda7215f1227c4f6af'}
+  - {seq: 6, filename: KR6v0365_006.yaml, hash: 'sha256:a2b11a62ddb2a8643f8da93a6c65d51fc6b9d52ad3c632c10a6e0db7a5b6720e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0365_000.markers.yaml, hash: 'sha256:198ca3a27ccab71bbb3767fb8fcde6362360669edc2336c8fd711ddc16b8b001'}
-  - {seq: 1, role: markers, filename: assets/KR6v0365_001.markers.yaml, hash: 'sha256:4857387b22563e5c87f2a2a11f6aa5a9fcef3bb8609cdedfa8bb20d856d27d74'}
-  - {seq: 2, role: markers, filename: assets/KR6v0365_002.markers.yaml, hash: 'sha256:29ed820116fadd7ba15a924c9c040e48d4b6e54c66c1ff04764584f78cf6ce16'}
-  - {seq: 3, role: markers, filename: assets/KR6v0365_003.markers.yaml, hash: 'sha256:0ae6b762758647e3dd6fd38dbc7c34ec49407710780c0ace7195eec2492028e3'}
-  - {seq: 4, role: markers, filename: assets/KR6v0365_004.markers.yaml, hash: 'sha256:9200d1543c2dfc7af9ca860bf4909d9fdd95a26f1cf4b626099ee9faf910635c'}
-  - {seq: 5, role: markers, filename: assets/KR6v0365_005.markers.yaml, hash: 'sha256:641b2ab7adf167229cacfcad075a4cda5ff18ca8026d1c0566e62cfc9f9e071c'}
-  - {seq: 6, role: markers, filename: assets/KR6v0365_006.markers.yaml, hash: 'sha256:25b146e38f2ce235ec7609f464792c1414b020696029de68e1bc2bc271c1ab54'}
+  - {seq: 1, role: markers, filename: assets/KR6v0365_001.markers.yaml, hash: 'sha256:d06c70e5380eedd09fc3a9579ac5ce6742d9f5215c8b15256f3a2dacec006a2b'}
+  - {seq: 2, role: markers, filename: assets/KR6v0365_002.markers.yaml, hash: 'sha256:fba92a76418a902d48a39b580fc290b14c3ce909e5e67338e7032c245910e45b'}
+  - {seq: 3, role: markers, filename: assets/KR6v0365_003.markers.yaml, hash: 'sha256:0b8f4b8f761afaadda642ebf9c7e7b70d767058a9137498aab33921caac31d9b'}
+  - {seq: 4, role: markers, filename: assets/KR6v0365_004.markers.yaml, hash: 'sha256:bea36fb0787a481803cb4047141837ecc69c23d6ab893beb2fb508f64ae55c0b'}
+  - {seq: 5, role: markers, filename: assets/KR6v0365_005.markers.yaml, hash: 'sha256:8577574702a3b67980ac346de5d160e5c27de785bab9b61dc5fabc9347f817fa'}
+  - {seq: 6, role: markers, filename: assets/KR6v0365_006.markers.yaml, hash: 'sha256:db48329087821ab7559ed17e27452cc0349c017e8d4cf159b205ef8691e72a84'}
 table_of_contents:
 - ref:
     seq: 1
@@ -94,4 +94,7 @@ table_of_contents:
   label: 菩提道次第直講卷第六
   type: juan
   level: 1
-hash: sha256:4b67630c3bd360740d955202e5ffba43b8bff2fdf9a130f55a03b633c8a98037
+hash: sha256:cfdfb1831198bdda295efed5624ab8b40b83993044f2af5c9b0509f2fd32f88c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
